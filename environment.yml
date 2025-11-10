@@ -1,0 +1,44 @@
+name: sp_forecast
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.13.0
+  - pip
+  # Core Jupyter setup
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+
+  # Scientific / ML base
+  - numpy
+  - pandas
+  - scikit-learn
+  - scipy
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - plotly
+  - tqdm
+  - pyyaml
+  - python-dotenv
+  - optuna
+  - rich
+  - typer
+
+  # Optional (text / logging)
+  - black
+  - ruff
+
+  # use pip for MPS-friendly builds and web stack
+  - pip:
+      - torch           # installs the MPS-compatible wheel for Apple Silicon
+      - torchvision
+      - torchaudio
+      - yfinance
+      - fastapi
+      - uvicorn[standard]
+      - httpx
+      - python-on-whales   # optional Docker helper
+
