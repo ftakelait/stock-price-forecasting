@@ -1,0 +1,8 @@
+model,roc_auc,precision_at_10,recall_at_10
+random,0.503,0.496,0.021
+momentum_1d,0.496,0.569,0.025
+momentum_20d,0.491,0.548,0.023
+momentum_260d,0.508,0.612,0.027
+momentum_composite,0.500,0.571,0.024
+logistic,0.513,0.573,0.025
+panel_lstm,0.548,0.574,0.024

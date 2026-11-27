@@ -1,0 +1,22 @@
+{
+  "protocol": "complete",
+  "seed": 42,
+  "lookback": 60,
+  "lags": [260, 180, 150, 120, 100, 80, 60, 40, 20, 15, 10, 5, 1],
+  "horizon": 10,
+  "threshold": 0.02,
+  "train_years": [2018, 2019],
+  "validation_year": 2020,
+  "test_year": 2021,
+  "top_k": 10,
+  "lstm_units": 128,
+  "head_units": 128,
+  "embedding_dim": 8,
+  "dropout": 0.2,
+  "l2": 0.0001,
+  "learning_rate": 0.0003,
+  "epochs": 100,
+  "patience": 10,
+  "logistic_c": 0.1,
+  "logistic_max_iter": 300
+}

@@ -1,0 +1,495 @@
+symbol,sector,sector_source
+A,Health Care,local_gics_snapshot
+AAL,Industrials,manual_historical_mapping
+AAP,Consumer Discretionary,manual_historical_mapping
+AAPL,Information Technology,local_gics_snapshot
+ABBV,Health Care,local_gics_snapshot
+ABMD,Health Care,manual_historical_mapping
+ABT,Health Care,local_gics_snapshot
+ACN,Information Technology,local_gics_snapshot
+ADBE,Information Technology,local_gics_snapshot
+ADI,Information Technology,local_gics_snapshot
+ADM,Consumer Staples,local_gics_snapshot
+ADP,Industrials,local_gics_snapshot
+ADSK,Information Technology,local_gics_snapshot
+AEE,Utilities,local_gics_snapshot
+AEP,Utilities,local_gics_snapshot
+AES,Utilities,local_gics_snapshot
+AFL,Financials,local_gics_snapshot
+AIG,Financials,local_gics_snapshot
+AIZ,Financials,local_gics_snapshot
+AJG,Financials,local_gics_snapshot
+AKAM,Information Technology,local_gics_snapshot
+ALB,Materials,local_gics_snapshot
+ALGN,Health Care,local_gics_snapshot
+ALK,Industrials,manual_historical_mapping
+ALL,Financials,local_gics_snapshot
+ALLE,Industrials,local_gics_snapshot
+AMAT,Information Technology,local_gics_snapshot
+AMD,Information Technology,local_gics_snapshot
+AME,Industrials,local_gics_snapshot
+AMGN,Health Care,local_gics_snapshot
+AMP,Financials,local_gics_snapshot
+AMT,Real Estate,local_gics_snapshot
+AMZN,Consumer Discretionary,local_gics_snapshot
+ANET,Information Technology,local_gics_snapshot
+ANSS,Information Technology,manual_historical_mapping
+AON,Financials,local_gics_snapshot
+AOS,Industrials,local_gics_snapshot
+APA,Energy,local_gics_snapshot
+APD,Materials,local_gics_snapshot
+APH,Information Technology,local_gics_snapshot
+APTV,Consumer Discretionary,local_gics_snapshot
+ARE,Real Estate,local_gics_snapshot
+ATO,Utilities,local_gics_snapshot
+ATVI,Communication Services,manual_historical_mapping
+AVB,Real Estate,local_gics_snapshot
+AVGO,Information Technology,local_gics_snapshot
+AVY,Materials,local_gics_snapshot
+AWK,Utilities,local_gics_snapshot
+AXP,Financials,local_gics_snapshot
+AZO,Consumer Discretionary,local_gics_snapshot
+BA,Industrials,local_gics_snapshot
+BAC,Financials,local_gics_snapshot
+BALL,Materials,local_gics_snapshot
+BAX,Health Care,local_gics_snapshot
+BBWI,Consumer Discretionary,manual_historical_mapping
+BBY,Consumer Discretionary,local_gics_snapshot
+BDX,Health Care,local_gics_snapshot
+BEN,Financials,local_gics_snapshot
+BF-B,Consumer Staples,local_gics_snapshot
+BIIB,Health Care,local_gics_snapshot
+BIO,Health Care,manual_historical_mapping
+BK,Financials,local_gics_snapshot
+BKNG,Consumer Discretionary,local_gics_snapshot
+BKR,Energy,local_gics_snapshot
+BLK,Financials,local_gics_snapshot
+BMY,Health Care,local_gics_snapshot
+BR,Industrials,local_gics_snapshot
+BRK-B,Financials,local_gics_snapshot
+BRO,Financials,local_gics_snapshot
+BSX,Health Care,local_gics_snapshot
+BWA,Consumer Discretionary,manual_historical_mapping
+BXP,Real Estate,local_gics_snapshot
+C,Financials,local_gics_snapshot
+CAG,Consumer Staples,local_gics_snapshot
+CAH,Health Care,local_gics_snapshot
+CAT,Industrials,local_gics_snapshot
+CB,Financials,local_gics_snapshot
+CBOE,Financials,local_gics_snapshot
+CBRE,Real Estate,local_gics_snapshot
+CCI,Real Estate,local_gics_snapshot
+CCL,Consumer Discretionary,local_gics_snapshot
+CDNS,Information Technology,local_gics_snapshot
+CDW,Information Technology,local_gics_snapshot
+CE,Materials,manual_historical_mapping
+CERN,Health Care,manual_historical_mapping
+CF,Materials,local_gics_snapshot
+CFG,Financials,local_gics_snapshot
+CHD,Consumer Staples,local_gics_snapshot
+CHRW,Industrials,local_gics_snapshot
+CHTR,Communication Services,local_gics_snapshot
+CI,Health Care,local_gics_snapshot
+CINF,Financials,local_gics_snapshot
+CL,Consumer Staples,local_gics_snapshot
+CLX,Consumer Staples,local_gics_snapshot
+CMA,Financials,manual_historical_mapping
+CMCSA,Communication Services,local_gics_snapshot
+CME,Financials,local_gics_snapshot
+CMG,Consumer Discretionary,local_gics_snapshot
+CMI,Industrials,local_gics_snapshot
+CMS,Utilities,local_gics_snapshot
+CNC,Health Care,local_gics_snapshot
+CNP,Utilities,local_gics_snapshot
+COF,Financials,local_gics_snapshot
+COO,Health Care,local_gics_snapshot
+COP,Energy,local_gics_snapshot
+COR,Health Care,local_gics_snapshot
+COST,Consumer Staples,local_gics_snapshot
+CPB,Consumer Staples,local_gics_snapshot
+CPRT,Industrials,local_gics_snapshot
+CRL,Health Care,local_gics_snapshot
+CRM,Information Technology,local_gics_snapshot
+CSCO,Information Technology,local_gics_snapshot
+CSX,Industrials,local_gics_snapshot
+CTAS,Industrials,local_gics_snapshot
+CTLT,Health Care,manual_historical_mapping
+CTRA,Energy,local_gics_snapshot
+CTSH,Information Technology,local_gics_snapshot
+CTXS,Information Technology,manual_historical_mapping
+CVS,Health Care,local_gics_snapshot
+CVX,Energy,local_gics_snapshot
+CZR,Consumer Discretionary,manual_historical_mapping
+D,Utilities,local_gics_snapshot
+DAL,Industrials,local_gics_snapshot
+DD,Materials,local_gics_snapshot
+DE,Industrials,local_gics_snapshot
+DFS,Financials,manual_historical_mapping
+DG,Consumer Staples,local_gics_snapshot
+DGX,Health Care,local_gics_snapshot
+DHI,Consumer Discretionary,local_gics_snapshot
+DHR,Health Care,local_gics_snapshot
+DIS,Communication Services,local_gics_snapshot
+DISCA,Communication Services,manual_historical_mapping
+DISCK,Communication Services,manual_historical_mapping
+DISH,Communication Services,manual_historical_mapping
+DLR,Real Estate,local_gics_snapshot
+DLTR,Consumer Staples,local_gics_snapshot
+DOV,Industrials,local_gics_snapshot
+DPZ,Consumer Discretionary,local_gics_snapshot
+DRE,Real Estate,manual_historical_mapping
+DRI,Consumer Discretionary,local_gics_snapshot
+DTE,Utilities,local_gics_snapshot
+DUK,Utilities,local_gics_snapshot
+DVA,Health Care,local_gics_snapshot
+DVN,Energy,local_gics_snapshot
+DXC,Information Technology,manual_historical_mapping
+DXCM,Health Care,local_gics_snapshot
+EA,Communication Services,local_gics_snapshot
+EBAY,Consumer Discretionary,local_gics_snapshot
+ECL,Materials,local_gics_snapshot
+ED,Utilities,local_gics_snapshot
+EFX,Industrials,local_gics_snapshot
+EG,Financials,local_gics_snapshot
+EIX,Utilities,local_gics_snapshot
+EL,Consumer Staples,local_gics_snapshot
+ELV,Health Care,local_gics_snapshot
+EMN,Materials,manual_historical_mapping
+EMR,Industrials,local_gics_snapshot
+ENPH,Information Technology,manual_historical_mapping
+EOG,Energy,local_gics_snapshot
+EPAM,Information Technology,local_gics_snapshot
+EQIX,Real Estate,local_gics_snapshot
+EQR,Real Estate,local_gics_snapshot
+ES,Utilities,local_gics_snapshot
+ESS,Real Estate,local_gics_snapshot
+ETN,Industrials,local_gics_snapshot
+ETR,Utilities,local_gics_snapshot
+ETSY,Consumer Discretionary,manual_historical_mapping
+EVRG,Utilities,local_gics_snapshot
+EW,Health Care,local_gics_snapshot
+EXC,Utilities,local_gics_snapshot
+EXPD,Industrials,local_gics_snapshot
+EXPE,Consumer Discretionary,local_gics_snapshot
+EXR,Real Estate,local_gics_snapshot
+F,Consumer Discretionary,local_gics_snapshot
+FANG,Energy,local_gics_snapshot
+FAST,Industrials,local_gics_snapshot
+FBIN,Industrials,manual_historical_mapping
+FCX,Materials,local_gics_snapshot
+FDS,Financials,local_gics_snapshot
+FDX,Industrials,local_gics_snapshot
+FE,Utilities,local_gics_snapshot
+FFIV,Information Technology,local_gics_snapshot
+FIS,Financials,local_gics_snapshot
+FISV,Financials,local_gics_snapshot
+FITB,Financials,local_gics_snapshot
+FLT,Financials,manual_historical_mapping
+FMC,Materials,manual_historical_mapping
+FOX,Communication Services,local_gics_snapshot
+FRC,Financials,manual_historical_mapping
+FRT,Real Estate,local_gics_snapshot
+FTNT,Information Technology,local_gics_snapshot
+FTV,Industrials,local_gics_snapshot
+GD,Industrials,local_gics_snapshot
+GE,Industrials,local_gics_snapshot
+GEN,Information Technology,local_gics_snapshot
+GILD,Health Care,local_gics_snapshot
+GIS,Consumer Staples,local_gics_snapshot
+GL,Financials,local_gics_snapshot
+GLW,Information Technology,local_gics_snapshot
+GM,Consumer Discretionary,local_gics_snapshot
+GNRC,Industrials,local_gics_snapshot
+GOOG,Communication Services,local_gics_snapshot
+GOOGL,Communication Services,local_gics_snapshot
+GPC,Consumer Discretionary,local_gics_snapshot
+GPN,Financials,local_gics_snapshot
+GPS,Consumer Discretionary,manual_historical_mapping
+GRMN,Consumer Discretionary,local_gics_snapshot
+GS,Financials,local_gics_snapshot
+GWW,Industrials,local_gics_snapshot
+HAL,Energy,local_gics_snapshot
+HAS,Consumer Discretionary,local_gics_snapshot
+HBAN,Financials,local_gics_snapshot
+HCA,Health Care,local_gics_snapshot
+HD,Consumer Discretionary,local_gics_snapshot
+HES,Energy,manual_historical_mapping
+HIG,Financials,local_gics_snapshot
+HII,Industrials,local_gics_snapshot
+HLT,Consumer Discretionary,local_gics_snapshot
+HOLX,Health Care,local_gics_snapshot
+HON,Industrials,local_gics_snapshot
+HPE,Information Technology,local_gics_snapshot
+HPQ,Information Technology,local_gics_snapshot
+HRL,Consumer Staples,local_gics_snapshot
+HSIC,Health Care,local_gics_snapshot
+HST,Real Estate,local_gics_snapshot
+HSY,Consumer Staples,local_gics_snapshot
+HUM,Health Care,local_gics_snapshot
+HWM,Industrials,local_gics_snapshot
+IBM,Information Technology,local_gics_snapshot
+ICE,Financials,local_gics_snapshot
+IDXX,Health Care,local_gics_snapshot
+IEX,Industrials,local_gics_snapshot
+IFF,Materials,local_gics_snapshot
+ILMN,Health Care,manual_historical_mapping
+INCY,Health Care,local_gics_snapshot
+INTC,Information Technology,local_gics_snapshot
+INTU,Information Technology,local_gics_snapshot
+IP,Materials,local_gics_snapshot
+IPG,Communication Services,local_gics_snapshot
+IPGP,Information Technology,manual_historical_mapping
+IQV,Health Care,local_gics_snapshot
+IRM,Real Estate,local_gics_snapshot
+ISRG,Health Care,local_gics_snapshot
+IT,Information Technology,local_gics_snapshot
+ITW,Industrials,local_gics_snapshot
+IVZ,Financials,local_gics_snapshot
+J,Industrials,local_gics_snapshot
+JBHT,Industrials,local_gics_snapshot
+JCI,Industrials,local_gics_snapshot
+JKHY,Financials,local_gics_snapshot
+JNJ,Health Care,local_gics_snapshot
+JNPR,Information Technology,manual_historical_mapping
+JPM,Financials,local_gics_snapshot
+K,Consumer Staples,local_gics_snapshot
+KEY,Financials,local_gics_snapshot
+KEYS,Information Technology,local_gics_snapshot
+KHC,Consumer Staples,local_gics_snapshot
+KIM,Real Estate,local_gics_snapshot
+KLAC,Information Technology,local_gics_snapshot
+KMB,Consumer Staples,local_gics_snapshot
+KMI,Energy,local_gics_snapshot
+KMX,Consumer Discretionary,manual_historical_mapping
+KO,Consumer Staples,local_gics_snapshot
+KR,Consumer Staples,local_gics_snapshot
+L,Financials,local_gics_snapshot
+LDOS,Industrials,local_gics_snapshot
+LEN,Consumer Discretionary,local_gics_snapshot
+LH,Health Care,local_gics_snapshot
+LHX,Industrials,local_gics_snapshot
+LIN,Materials,local_gics_snapshot
+LKQ,Consumer Discretionary,local_gics_snapshot
+LLY,Health Care,local_gics_snapshot
+LMT,Industrials,local_gics_snapshot
+LNC,Financials,manual_historical_mapping
+LNT,Utilities,local_gics_snapshot
+LOW,Consumer Discretionary,local_gics_snapshot
+LRCX,Information Technology,local_gics_snapshot
+LUMN,Communication Services,manual_historical_mapping
+LUV,Industrials,local_gics_snapshot
+LVS,Consumer Discretionary,local_gics_snapshot
+LW,Consumer Staples,local_gics_snapshot
+LYB,Materials,local_gics_snapshot
+LYV,Communication Services,local_gics_snapshot
+MA,Financials,local_gics_snapshot
+MAA,Real Estate,local_gics_snapshot
+MAR,Consumer Discretionary,local_gics_snapshot
+MAS,Industrials,local_gics_snapshot
+MCD,Consumer Discretionary,local_gics_snapshot
+MCHP,Information Technology,local_gics_snapshot
+MCK,Health Care,local_gics_snapshot
+MCO,Financials,local_gics_snapshot
+MDLZ,Consumer Staples,local_gics_snapshot
+MDT,Health Care,local_gics_snapshot
+MET,Financials,local_gics_snapshot
+META,Communication Services,local_gics_snapshot
+MGM,Consumer Discretionary,local_gics_snapshot
+MHK,Consumer Discretionary,local_gics_snapshot
+MKC,Consumer Staples,local_gics_snapshot
+MKTX,Financials,manual_historical_mapping
+MLM,Materials,local_gics_snapshot
+MMC,Financials,local_gics_snapshot
+MMM,Industrials,local_gics_snapshot
+MNST,Consumer Staples,local_gics_snapshot
+MO,Consumer Staples,local_gics_snapshot
+MOS,Materials,local_gics_snapshot
+MPC,Energy,local_gics_snapshot
+MPWR,Information Technology,local_gics_snapshot
+MRK,Health Care,local_gics_snapshot
+MRO,Energy,manual_historical_mapping
+MS,Financials,local_gics_snapshot
+MSCI,Financials,local_gics_snapshot
+MSFT,Information Technology,local_gics_snapshot
+MSI,Information Technology,local_gics_snapshot
+MTB,Financials,local_gics_snapshot
+MTCH,Communication Services,local_gics_snapshot
+MTD,Health Care,local_gics_snapshot
+MU,Information Technology,local_gics_snapshot
+NCLH,Consumer Discretionary,local_gics_snapshot
+NDAQ,Financials,local_gics_snapshot
+NEE,Utilities,local_gics_snapshot
+NEM,Materials,local_gics_snapshot
+NFLX,Communication Services,local_gics_snapshot
+NI,Utilities,local_gics_snapshot
+NKE,Consumer Discretionary,local_gics_snapshot
+NLSN,Communication Services,manual_historical_mapping
+NOC,Industrials,local_gics_snapshot
+NOW,Information Technology,local_gics_snapshot
+NRG,Utilities,local_gics_snapshot
+NSC,Industrials,local_gics_snapshot
+NTAP,Information Technology,local_gics_snapshot
+NTRS,Financials,local_gics_snapshot
+NUE,Materials,local_gics_snapshot
+NVDA,Information Technology,local_gics_snapshot
+NVR,Consumer Discretionary,local_gics_snapshot
+NWL,Consumer Staples,manual_historical_mapping
+NWS,Communication Services,local_gics_snapshot
+NWSA,Communication Services,local_gics_snapshot
+NXPI,Information Technology,local_gics_snapshot
+O,Real Estate,local_gics_snapshot
+ODFL,Industrials,local_gics_snapshot
+OKE,Energy,local_gics_snapshot
+OMC,Communication Services,local_gics_snapshot
+ORCL,Information Technology,local_gics_snapshot
+ORLY,Consumer Discretionary,local_gics_snapshot
+OXY,Energy,local_gics_snapshot
+PARA,Communication Services,manual_historical_mapping
+PAYC,Industrials,local_gics_snapshot
+PAYX,Industrials,local_gics_snapshot
+PBCT,Financials,manual_historical_mapping
+PCAR,Industrials,local_gics_snapshot
+PEAK,Real Estate,manual_historical_mapping
+PEG,Utilities,local_gics_snapshot
+PENN,Consumer Discretionary,manual_historical_mapping
+PEP,Consumer Staples,local_gics_snapshot
+PFE,Health Care,local_gics_snapshot
+PFG,Financials,local_gics_snapshot
+PG,Consumer Staples,local_gics_snapshot
+PGR,Financials,local_gics_snapshot
+PH,Industrials,local_gics_snapshot
+PHM,Consumer Discretionary,local_gics_snapshot
+PKG,Materials,local_gics_snapshot
+PLD,Real Estate,local_gics_snapshot
+PM,Consumer Staples,local_gics_snapshot
+PNC,Financials,local_gics_snapshot
+PNR,Industrials,local_gics_snapshot
+PNW,Utilities,local_gics_snapshot
+POOL,Consumer Discretionary,local_gics_snapshot
+PPG,Materials,local_gics_snapshot
+PPL,Utilities,local_gics_snapshot
+PRU,Financials,local_gics_snapshot
+PSA,Real Estate,local_gics_snapshot
+PSX,Energy,local_gics_snapshot
+PTC,Information Technology,local_gics_snapshot
+PVH,Consumer Discretionary,manual_historical_mapping
+PWR,Industrials,local_gics_snapshot
+PXD,Energy,manual_historical_mapping
+PYPL,Financials,local_gics_snapshot
+QCOM,Information Technology,local_gics_snapshot
+QRVO,Information Technology,manual_historical_mapping
+RCL,Consumer Discretionary,local_gics_snapshot
+REG,Real Estate,local_gics_snapshot
+REGN,Health Care,local_gics_snapshot
+RF,Financials,local_gics_snapshot
+RHI,Industrials,manual_historical_mapping
+RJF,Financials,local_gics_snapshot
+RL,Consumer Discretionary,local_gics_snapshot
+RMD,Health Care,local_gics_snapshot
+ROK,Industrials,local_gics_snapshot
+ROL,Industrials,local_gics_snapshot
+ROP,Information Technology,local_gics_snapshot
+ROST,Consumer Discretionary,local_gics_snapshot
+RSG,Industrials,local_gics_snapshot
+RTX,Industrials,local_gics_snapshot
+RVTY,Health Care,local_gics_snapshot
+SBAC,Real Estate,local_gics_snapshot
+SBNY,Financials,manual_historical_mapping
+SBUX,Consumer Discretionary,local_gics_snapshot
+SCHW,Financials,local_gics_snapshot
+SEDG,Information Technology,manual_historical_mapping
+SEE,Materials,manual_historical_mapping
+SHW,Materials,local_gics_snapshot
+SIVB,Financials,manual_historical_mapping
+SJM,Consumer Staples,local_gics_snapshot
+SLB,Energy,local_gics_snapshot
+SNA,Industrials,local_gics_snapshot
+SNPS,Information Technology,local_gics_snapshot
+SO,Utilities,local_gics_snapshot
+SPG,Real Estate,local_gics_snapshot
+SPGI,Financials,local_gics_snapshot
+SRE,Utilities,local_gics_snapshot
+STE,Health Care,local_gics_snapshot
+STT,Financials,local_gics_snapshot
+STX,Information Technology,local_gics_snapshot
+STZ,Consumer Staples,local_gics_snapshot
+SWK,Industrials,local_gics_snapshot
+SWKS,Information Technology,local_gics_snapshot
+SYF,Financials,local_gics_snapshot
+SYK,Health Care,local_gics_snapshot
+SYY,Consumer Staples,local_gics_snapshot
+T,Communication Services,local_gics_snapshot
+TAP,Consumer Staples,local_gics_snapshot
+TDG,Industrials,local_gics_snapshot
+TDY,Information Technology,local_gics_snapshot
+TECH,Health Care,local_gics_snapshot
+TEL,Information Technology,local_gics_snapshot
+TER,Information Technology,local_gics_snapshot
+TFC,Financials,local_gics_snapshot
+TFX,Health Care,manual_historical_mapping
+TGT,Consumer Staples,local_gics_snapshot
+TJX,Consumer Discretionary,local_gics_snapshot
+TMO,Health Care,local_gics_snapshot
+TMUS,Communication Services,local_gics_snapshot
+TPR,Consumer Discretionary,local_gics_snapshot
+TRMB,Information Technology,local_gics_snapshot
+TROW,Financials,local_gics_snapshot
+TRV,Financials,local_gics_snapshot
+TSCO,Consumer Discretionary,local_gics_snapshot
+TSLA,Consumer Discretionary,local_gics_snapshot
+TSN,Consumer Staples,local_gics_snapshot
+TT,Industrials,local_gics_snapshot
+TTWO,Communication Services,local_gics_snapshot
+TWTR,Communication Services,manual_historical_mapping
+TXN,Information Technology,local_gics_snapshot
+TXT,Industrials,local_gics_snapshot
+TYL,Information Technology,local_gics_snapshot
+UA,Consumer Discretionary,manual_historical_mapping
+UAA,Consumer Discretionary,manual_historical_mapping
+UAL,Industrials,local_gics_snapshot
+UDR,Real Estate,local_gics_snapshot
+UHS,Health Care,local_gics_snapshot
+ULTA,Consumer Discretionary,local_gics_snapshot
+UNH,Health Care,local_gics_snapshot
+UNP,Industrials,local_gics_snapshot
+UPS,Industrials,local_gics_snapshot
+URI,Industrials,local_gics_snapshot
+USB,Financials,local_gics_snapshot
+V,Financials,local_gics_snapshot
+VFC,Consumer Discretionary,manual_historical_mapping
+VLO,Energy,local_gics_snapshot
+VMC,Materials,local_gics_snapshot
+VNO,Real Estate,manual_historical_mapping
+VRSK,Industrials,local_gics_snapshot
+VRSN,Information Technology,local_gics_snapshot
+VRTX,Health Care,local_gics_snapshot
+VTR,Real Estate,local_gics_snapshot
+VTRS,Health Care,local_gics_snapshot
+VZ,Communication Services,local_gics_snapshot
+WAB,Industrials,local_gics_snapshot
+WAT,Health Care,local_gics_snapshot
+WBA,Consumer Staples,manual_historical_mapping
+WDC,Information Technology,local_gics_snapshot
+WEC,Utilities,local_gics_snapshot
+WELL,Real Estate,local_gics_snapshot
+WFC,Financials,local_gics_snapshot
+WHR,Consumer Discretionary,manual_historical_mapping
+WM,Industrials,local_gics_snapshot
+WMB,Energy,local_gics_snapshot
+WMT,Consumer Staples,local_gics_snapshot
+WRB,Financials,local_gics_snapshot
+WRK,Materials,manual_historical_mapping
+WST,Health Care,local_gics_snapshot
+WTW,Financials,local_gics_snapshot
+WY,Real Estate,local_gics_snapshot
+WYNN,Consumer Discretionary,local_gics_snapshot
+XEL,Utilities,local_gics_snapshot
+XLNX,Information Technology,manual_historical_mapping
+XOM,Energy,local_gics_snapshot
+XRAY,Health Care,manual_historical_mapping
+XYL,Industrials,local_gics_snapshot
+YUM,Consumer Discretionary,local_gics_snapshot
+ZBH,Health Care,local_gics_snapshot
+ZBRA,Information Technology,local_gics_snapshot
+ZION,Financials,manual_historical_mapping
+ZTS,Health Care,local_gics_snapshot

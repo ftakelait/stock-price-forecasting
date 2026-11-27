@@ -1,24 +1,11 @@
-# Python
 __pycache__/
-*.pyc
-
-# Jupyter
 .ipynb_checkpoints/
-
-# Data & models
-data/
-models/
-results/
-
-# Environments
-.env
-.venv/
-venv/
-
-# OS
 .DS_Store
-
-# IDEs
-.vscode/
-.idea/
-
+.venv/
+.env
+/legacy/
+/data/raw/*
+!/data/raw/.gitkeep
+/results/*
+!/results/reported.csv
+!/results/README.md
